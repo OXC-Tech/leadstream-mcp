@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leadstream": {
+      "type": "http",
+      "url": "https://api.leadstreamapp.com/mcp"
+    }
+  }
+}

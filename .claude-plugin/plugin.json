@@ -1,0 +1,13 @@
+{
+  "name": "leadstream",
+  "version": "1.0.0",
+  "description": "Run your real estate CRM: properties, people, deals, tasks, notes, SMS, campaigns and reports.",
+  "author": {
+    "name": "OXC Tech",
+    "email": "support@leadstreamapp.com"
+  },
+  "homepage": "https://leadstreamapp.com/",
+  "repository": "https://github.com/OXC-Tech/leadstream-mcp",
+  "license": "MIT",
+  "keywords": ["leadstream", "real estate", "crm", "mcp"]
+}
