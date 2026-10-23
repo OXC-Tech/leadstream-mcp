@@ -62,6 +62,6 @@ Disconnect in your AI app, or revoke the connection in LeadStream under **Settin
 
 ## Support and policies
 
-- Support: [leadstreamapp.com/support](https://leadstreamapp.com/support) · support@leadstreamapp.com
+- Support: [leadstreamapp.com/support](https://leadstreamapp.com/support) · team@oxctech.com
 - Privacy: [leadstreamapp.com/privacy](https://leadstreamapp.com/privacy)
 - Terms: [leadstreamapp.com/terms](https://leadstreamapp.com/terms)
