@@ -25,7 +25,6 @@ The exact tool list is served live by the server and grows over time.
 
 - **What needs your approval:** sending texts, starting campaigns or sequences that can send them, inviting teammates, sending documents for signature, permanent deletions and extra import charges all wait until a person approves them. If nobody approves, they don't happen.
 - **What it costs:** your normal LeadStream usage charges apply. Extra imports and added paid users can cost more. A person has to approve either one before anything is charged.
-- **What it can't do:** it can't place phone calls or start the dialer.
 - **Access:** it only sees and changes what your role allows, in the LeadStream organization you connect.
 - **Your data:** the company that makes your AI app receives what you ask and the LeadStream results needed to answer. We keep a security record of each request for 90 days, without your prompts, contact details, notes or message text. If an admin turns on "Save AI app activity", we also save what the app asks for and what LeadStream sends back for 30 days.
 
